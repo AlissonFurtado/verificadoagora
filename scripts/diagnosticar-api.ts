@@ -61,6 +61,19 @@ export async function diagnosticarApi(accessToken: string, meliId: string): Prom
       resultados.push({ rota: 'buy_box_winner', status: vencedor ? 1 : 0, campos: vencedor ? Object.keys(vencedor) : [] });
       if (typeof vencedor?.item_id === 'string') itemId = vencedor.item_id;
     }
+    // O multiget responde 200 mesmo quando cada anúncio vem com erro: grava o
+    // código interno e o preço (dado público do anúncio, nada pessoal).
+    if (rota.startsWith('/items?ids=') && Array.isArray(json)) {
+      for (const el of json as Array<Record<string, unknown>>) {
+        const corpo = (el.body ?? {}) as Record<string, unknown>;
+        resultados.push({
+          rota: `multiget ${String(corpo.id ?? '?')}`,
+          status: Number(el.code ?? 0),
+          campos: [`price=${String(corpo.price ?? '')}`, `status=${String(corpo.status ?? '')}`, ...Object.keys(corpo).slice(0, 30)],
+          erro: el.code === 200 ? undefined : JSON.stringify(corpo).slice(0, 200),
+        });
+      }
+    }
   }
 
   fs.writeFileSync(
