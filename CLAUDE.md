@@ -134,6 +134,16 @@ em 11/09/2026, depois da pesquisa.
       lista tem a loja oficial a 328,98 e a 259) e Myskin (id 69: só vendedor
       sem loja oficial a 67,99).
     - ⚠️ A lista `/s` **não vem em ordem de preço** depois da 1ª linha.
+  - 🟡 **Conferência de 28/11 parou no captcha** (`/captcha/wall/web-risk-verification`)
+    depois de ~80 pedidos seguidos: 71 lidos, 50 aplicados, 60 ficaram com o
+    preço de 26/11 (do id ~74 em diante, incluindo os 117 a 135). Captcha é
+    dele, não resolvo. **Da próxima vez: lotes de ~60, com pausa longa entre
+    eles**, ou começar pelos que ficaram de fora.
+    - A lista `/s` veio **vazia para todos** em 28/11: li a buy box da ficha
+      `/p/{id}`, sem filtro de importado.
+    - 13 suspeitos não aplicados (sem a lista `/s` para ver o vendedor), quase
+      todos subindo depois da Black Friday: 7, 19, 25, 37, 39, 40, 41, 42, 52,
+      60, 61, 62, 69.
   - Plano B se o Meli não liberar: ler o preço pela página `/p/{id}/s`, como
     já fazemos à mão. Decisão dele.
 - Esta sessão (rotina das 8h de 25/11) não escreveu nem commitou nada no
