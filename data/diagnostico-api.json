@@ -1,5 +1,5 @@
 {
-  "rodado_em": "2026-11-30T23:52:49.728Z",
+  "rodado_em": "2026-12-02T08:24:25.044Z",
   "meli_id": "MLB27727511",
   "resultados": [
     {
@@ -82,7 +82,7 @@
     {
       "rota": "/products/MLB27727511/items",
       "status": 403,
-      "erro": "{\"message\":\"At least one policy returned UNAUTHORIZED.\",\"status\":403,\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"blocked_by\":\"PolicyAgent\"}\n"
+      "erro": "{\"message\":\"At least one policy returned UNAUTHORIZED.\",\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"blocked_by\":\"PolicyAgent\",\"status\":403}\n"
     },
     {
       "rota": "/sites/MLB/search?product_id=MLB27727511",
@@ -110,7 +110,7 @@
     {
       "rota": "/products/MLB27727511/items?limit=1",
       "status": 403,
-      "erro": "{\"message\":\"At least one policy returned UNAUTHORIZED.\",\"blocked_by\":\"PolicyAgent\",\"status\":403,\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\"}\n"
+      "erro": "{\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"message\":\"At least one policy returned UNAUTHORIZED.\",\"status\":403,\"blocked_by\":\"PolicyAgent\"}\n"
     },
     {
       "rota": "/items/MLB6199322700",
@@ -141,12 +141,12 @@
     {
       "rota": "/items/MLB6199322700/sale_price",
       "status": 403,
-      "erro": "{\"code\":\"access_denied\",\"error\":\"Access to the requested resource is forbidden\",\"status\":403}"
+      "erro": "{\"status\":403,\"error\":\"Access to the requested resource is forbidden\",\"code\":\"access_denied\"}"
     },
     {
       "rota": "/items/MLB6199322700/prices",
       "status": 403,
-      "erro": "{\"code\":\"access_denied\",\"error\":\"Access to the requested resource is forbidden\",\"status\":403}"
+      "erro": "{\"status\":403,\"error\":\"Access to the requested resource is forbidden\",\"code\":\"access_denied\"}"
     }
   ]
 }
