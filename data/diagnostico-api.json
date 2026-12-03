@@ -1,5 +1,5 @@
 {
-  "rodado_em": "2026-12-02T08:24:25.044Z",
+  "rodado_em": "2026-12-03T13:03:26.638Z",
   "meli_id": "MLB27727511",
   "resultados": [
     {
@@ -82,7 +82,7 @@
     {
       "rota": "/products/MLB27727511/items",
       "status": 403,
-      "erro": "{\"message\":\"At least one policy returned UNAUTHORIZED.\",\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"blocked_by\":\"PolicyAgent\",\"status\":403}\n"
+      "erro": "{\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"status\":403,\"message\":\"At least one policy returned UNAUTHORIZED.\",\"blocked_by\":\"PolicyAgent\"}\n"
     },
     {
       "rota": "/sites/MLB/search?product_id=MLB27727511",
@@ -110,7 +110,7 @@
     {
       "rota": "/products/MLB27727511/items?limit=1",
       "status": 403,
-      "erro": "{\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"message\":\"At least one policy returned UNAUTHORIZED.\",\"status\":403,\"blocked_by\":\"PolicyAgent\"}\n"
+      "erro": "{\"message\":\"At least one policy returned UNAUTHORIZED.\",\"status\":403,\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"blocked_by\":\"PolicyAgent\"}\n"
     },
     {
       "rota": "/items/MLB6199322700",
@@ -119,34 +119,18 @@
     },
     {
       "rota": "/items?ids=MLB6199322700",
-      "status": 200,
-      "campos": [
-        "0"
-      ]
-    },
-    {
-      "rota": "multiget MLB6199322700",
       "status": 403,
-      "campos": [
-        "price=",
-        "status=403",
-        "id",
-        "message",
-        "error",
-        "status",
-        "cause"
-      ],
-      "erro": "{\"id\":\"MLB6199322700\",\"message\":\"Access to the requested resource is forbidden\",\"error\":\"access_denied\",\"status\":403,\"cause\":null}"
+      "erro": "{\"message\":\"Resource deprecated - client no longer allowed to consume this resource\",\"error\":\"ResourceDeprecated\",\"status\":403}"
     },
     {
       "rota": "/items/MLB6199322700/sale_price",
       "status": 403,
-      "erro": "{\"status\":403,\"error\":\"Access to the requested resource is forbidden\",\"code\":\"access_denied\"}"
+      "erro": "{\"code\":\"access_denied\",\"error\":\"Access to the requested resource is forbidden\",\"status\":403}"
     },
     {
       "rota": "/items/MLB6199322700/prices",
       "status": 403,
-      "erro": "{\"status\":403,\"error\":\"Access to the requested resource is forbidden\",\"code\":\"access_denied\"}"
+      "erro": "{\"error\":\"Access to the requested resource is forbidden\",\"status\":403,\"code\":\"access_denied\"}"
     }
   ]
 }
