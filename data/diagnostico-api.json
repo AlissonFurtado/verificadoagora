@@ -1,5 +1,5 @@
 {
-  "rodado_em": "2026-12-14T02:17:39.828Z",
+  "rodado_em": "2026-12-15T08:10:35.712Z",
   "meli_id": "MLB27727511",
   "resultados": [
     {
@@ -82,7 +82,7 @@
     {
       "rota": "/products/MLB27727511/items",
       "status": 403,
-      "erro": "{\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"blocked_by\":\"PolicyAgent\",\"message\":\"At least one policy returned UNAUTHORIZED.\",\"status\":403}\n"
+      "erro": "{\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"status\":403,\"message\":\"At least one policy returned UNAUTHORIZED.\",\"blocked_by\":\"PolicyAgent\"}\n"
     },
     {
       "rota": "/sites/MLB/search?product_id=MLB27727511",
@@ -91,8 +91,13 @@
     },
     {
       "rota": "/products/search?status=active&site_id=MLB&q=ar%20condicionado",
-      "status": 429,
-      "erro": "{\"message\":\"local_rate_limited\",\"status\":429}\n"
+      "status": 200,
+      "campos": [
+        "keywords",
+        "paging",
+        "results",
+        "query_type"
+      ]
     },
     {
       "rota": "/highlights/MLB/category/MLB1051",
@@ -105,7 +110,7 @@
     {
       "rota": "/products/MLB27727511/items?limit=1",
       "status": 403,
-      "erro": "{\"blocked_by\":\"PolicyAgent\",\"status\":403,\"message\":\"At least one policy returned UNAUTHORIZED.\",\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\"}\n"
+      "erro": "{\"status\":403,\"code\":\"PA_UNAUTHORIZED_RESULT_FROM_POLICIES\",\"message\":\"At least one policy returned UNAUTHORIZED.\",\"blocked_by\":\"PolicyAgent\"}\n"
     },
     {
       "rota": "/items/MLB6199322700",
@@ -120,12 +125,12 @@
     {
       "rota": "/items/MLB6199322700/sale_price",
       "status": 403,
-      "erro": "{\"code\":\"access_denied\",\"status\":403,\"error\":\"Access to the requested resource is forbidden\"}"
+      "erro": "{\"status\":403,\"error\":\"Access to the requested resource is forbidden\",\"code\":\"access_denied\"}"
     },
     {
       "rota": "/items/MLB6199322700/prices",
       "status": 403,
-      "erro": "{\"error\":\"Access to the requested resource is forbidden\",\"code\":\"access_denied\",\"status\":403}"
+      "erro": "{\"code\":\"access_denied\",\"error\":\"Access to the requested resource is forbidden\",\"status\":403}"
     }
   ]
 }
