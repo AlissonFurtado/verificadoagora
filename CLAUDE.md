@@ -55,6 +55,19 @@ leitura antes de opinar sobre o futuro desta landing:
 Um guia ou comparativo por semana, sem esperar que resolva o mês. Decisão dele
 em 11/09/2026, depois da pesquisa.
 
+## 21/12/2026: rotina das 8h — sem mudança no catálogo (5º dia seguido)
+
+- 🟢 **As 5 do `canal.mjs` (sem `--marcar`) foram mandadas por e-mail**, as
+  mesmas de 18 a 20/12 (preços não mudaram): Wap GTW 10, placa-mãe Asus
+  B550M-PLUS, Moto Edge 60 Fusion, GameSir T4 Nova Lite e projetor HY320.
+  Nenhuma marcada como publicada — quem decide postar é ele.
+- 🟢 **Nenhum produto sem `perguntas`:** os 135 do catálogo já têm. Não
+  escrevi nada, não commitei, não dei push (não tinha o que enviar).
+- 🔴 **Robô segue bloqueado pelo Meli, sem mudança desde 17/12.**
+  `historico.json` continua parado em 28/11. Não rodei o diagnóstico de novo
+  (`diagnostico-api.json` de 20/12 mostra o mesmo 403 de sempre, sem
+  informação nova).
+
 ## 20/12/2026: rotina das 8h — sem mudança no catálogo (4º dia seguido)
 
 - 🟢 **As 5 do `canal.mjs` (sem `--marcar`) foram mandadas por e-mail**, as
