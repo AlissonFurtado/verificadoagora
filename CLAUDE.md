@@ -55,20 +55,22 @@ leitura antes de opinar sobre o futuro desta landing:
 Um guia ou comparativo por semana, sem esperar que resolva o mês. Decisão dele
 em 11/09/2026, depois da pesquisa.
 
-## 18 a 24/12/2026: rotina das 8h, 7 dias seguidos sem mudança no catálogo
+## 18 a 26/12/2026: rotina das 8h, sem mudança no catálogo (25/12 não rodou)
 
 - 🟢 **As 5 do `canal.mjs` (sem `--marcar`) saem iguais todo dia desde 18/12**
   (preços não mudaram): Wap GTW 10, placa-mãe Asus B550M-PLUS, Moto Edge 60
   Fusion, GameSir T4 Nova Lite e projetor HY320. Mandadas por e-mail toda
-  manhã; nenhuma marcada como publicada — quem decide postar é ele.
-- 🟢 **Nenhum produto sem `perguntas`** nesses 7 dias: os 135 do catálogo já
-  têm, desde antes de 18/12. Nada escrito, commitado ou dado push nessas
-  rotinas (não havia o que enviar).
-- 🔴 **Robô segue bloqueado pelo Meli desde 17/12, sem mudança até 24/12.**
-  `historico.json` continua parado em 28/11 — todo "CAIU HOJE" do canal
-  compara contra esse ponto, não contra o dia (aviso dado no e-mail).
-  `diagnostico-api.json` (rodado por workflow à parte, não por esta rotina)
-  mostra o mesmo 403 de sempre dia após dia, sem informação nova.
+  manhã; nenhuma marcada como publicada — quem decide postar é ele. A rotina
+  de 25/12 (Natal) não rodou; a de 26/12 confirmou o mesmo padrão.
+- 🟢 **Nenhum produto sem `perguntas`** desde antes de 18/12: os 135 do
+  catálogo já têm. Nada escrito, commitado ou dado push nessas rotinas (não
+  havia o que enviar).
+- 🔴 **Robô segue bloqueado pelo Meli desde 17/12, sem mudança até 26/12.**
+  `historico.json` e `metadata.ultima_atualizacao` continuam parados em
+  28/11 — todo "CAIU HOJE" do canal compara contra esse ponto, não contra o
+  dia (aviso dado no e-mail). `diagnostico-api.json` (rodado por workflow à
+  parte, não por esta rotina) mostra o mesmo 403 de sempre dia após dia, sem
+  informação nova.
 
 ## 26/11/2026: 19 produtos novos (pisca-pisca e mais vendidos)
 
