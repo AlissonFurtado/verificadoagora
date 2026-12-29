@@ -55,13 +55,14 @@ leitura antes de opinar sobre o futuro desta landing:
 Um guia ou comparativo por semana, sem esperar que resolva o mês. Decisão dele
 em 11/09/2026, depois da pesquisa.
 
-## 18 a 28/12/2026: rotina das 8h, sem mudança no catálogo (25/12 não rodou)
+## 18 a 29/12/2026: rotina das 8h, sem mudança no catálogo (25/12 não rodou)
 
 - 🟢 **As 5 do `canal.mjs` (sem `--marcar`) saem iguais todo dia desde 18/12**
   (preços não mudaram): Wap GTW 10, placa-mãe Asus B550M-PLUS, Moto Edge 60
   Fusion, GameSir T4 Nova Lite e projetor HY320. Mandadas por e-mail toda
   manhã; nenhuma marcada como publicada — quem decide postar é ele. A rotina
-  de 25/12 (Natal) não rodou; 26/12, 27/12 e 28/12 confirmaram o mesmo padrão.
+  de 25/12 (Natal) não rodou; 26/12, 27/12, 28/12 e 29/12 confirmaram o mesmo
+  padrão.
 - 🟢 **Nenhum produto sem `perguntas`** desde antes de 18/12: os 135 do
   catálogo já têm. Nada escrito, commitado ou dado push nessas rotinas (não
   havia o que enviar).
